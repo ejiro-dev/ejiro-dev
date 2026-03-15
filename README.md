@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Rickson Emmanuel 👋
 
-<!--
-**ejiro-dev/ejiro-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Software Developer  
+🎓 Computer Science Student  
+🚀 Currently building projects to improve my programming skills
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech I'm Learning
+
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- Node.js (soon)
+- React (future)
+
+---
+
+## 📂 Current Project
+
+### MoodMix
+A music explorer web app that helps users discover songs, browse albums, and create playlists.
+
+Features in development:
+- Search artists
+- Browse albums
+- Responsive interface
+- Playlist creation
+- Spotify API integration
+
+---
+
+## 🎯 Goals
+
+- Build real-world projects
+- Improve full-stack development skills
+- Contribute to open source
+- Become a professional software engineer
+
+---
+
+⭐ Thanks for visiting my profile!
