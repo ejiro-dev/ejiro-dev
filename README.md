@@ -6,14 +6,37 @@
 
 ---
 
+## Interests
+Web Development
+Mobile App Development
+Gaming Development
+Data Science & AI
+
+---
+
 ## 🛠 Tech I'm Learning
 
 - HTML
 - CSS
 - JavaScript
 - Git & GitHub
-- Node.js (soon)
-- React (future)
+- Node.js
+- React
+- Python
+- PHP
+- MySQL,MongoDB,PostgreSQL
+- Java
+- Kotlin
+- Swift
+- Dart
+- React Native(Javascript)
+- C++
+- C##
+- Unity
+- Unreal Engine
+- R
+- Neural Networks
+- Machine learning
 
 ---
 
@@ -36,7 +59,7 @@ Features in development:
 - Build real-world projects
 - Improve full-stack development skills
 - Contribute to open source
-- Become a professional software engineer
+- Become a professional software engineer and developer
 
 ---
 
