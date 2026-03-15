@@ -1,4 +1,4 @@
-# Hi, I'm Rickson Emmanuel 👋
+# Hi, I'm Ejiro Rickson Emmanuel 👋
 
 💻 Aspiring Software Developer  
 🎓 Computer Science Student  
