@@ -1,8 +1,8 @@
-# Hi, I'm Ejiro Rickson Emmanuel 👋
+# Hi, I'm Ejiro Rickson Emmanuel 
 
-💻 Aspiring Software Developer  
-🎓 Computer Science Student  
-🚀 Currently building projects to improve my programming skills
+Aspiring Software Developer  
+Computer Science Student  
+Currently building projects to improve my programming skills
 
 ---
 
@@ -14,7 +14,7 @@ Data Science & AI
 
 ---
 
-## 🛠 Tech I'm Learning
+## Tech I'm Learning
 
 - HTML
 - CSS
@@ -40,7 +40,7 @@ Data Science & AI
 
 ---
 
-## 📂 Current Project
+## Current Project
 
 ### MoodMix
 A music explorer web app that helps users discover songs, browse albums, and create playlists.
@@ -54,7 +54,7 @@ Features in development:
 
 ---
 
-## 🎯 Goals
+## Goals
 
 - Build real-world projects
 - Improve full-stack development skills
@@ -63,4 +63,4 @@ Features in development:
 
 ---
 
-⭐ Thanks for visiting my profile!
+Thanks for visiting my profile!
